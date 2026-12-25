@@ -66,8 +66,7 @@ PRODUCT_PACKAGES += \
     libdpframework \
     libpq_prot \
     libteec \
-    audio.primary.mt8169 \
-    fireos.hardware.audio@6.0-impl \
+    audio.primary_amazon.mt8169 \
     fireos.hardware.audiosignalprocessor@1.0-impl \
     fireos.hardware.audiosignalprocessor@1.1-impl \
     libMtkOmxVenc \
